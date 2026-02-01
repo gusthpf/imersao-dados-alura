@@ -36,7 +36,7 @@ cd dashboard_salarios_dados
 pip install -r requirements.txt
 streamlit run app.py
 ```
-📊 Exemplo de Uso
+## 📊 Exemplo de Uso
 Selecione "2024" + "Sênior" + "Contrato" + "Empresa media" → Veja salário médio ser de ~$109k USD.
 
 <img width="947" height="706" alt="image" src="https://github.com/user-attachments/assets/558903e4-b72a-4525-96c8-3ffc2ea44c7d" />
@@ -48,12 +48,13 @@ Também veja que a maioria dos Data Scientists que ganham as maiores medias sala
 
 
 Limitações: Salários em USD; sem dados brasileiros específicos visíveis no código.
-📈 Dados
+
+## 📈 Dados
 Colunas chave: ano, senioridade, contrato, tamanho_empresa, cargo, usd, remoto, residencia_iso3
 
 Limitações: USD anual; sem dados BR específicos.
 
-🤝 Contribuições
+##🤝 Contribuições
 Fork → feat/nova-funcionalidade
 Commit + PR
 Teste: streamlit run app.py --server.port 8502
